@@ -13,3 +13,5 @@ A 2D HTML5 Canvas sports strategy game where you place players to intercept inco
 - Verified 60fps requestAnimationFrame loop.
 
 - Polished gameplay balance and HUD clarity.
+
+- Verified 60fps requestAnimationFrame loop.
