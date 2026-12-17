@@ -8,6 +8,14 @@ export function renderGame(ctx, state) {
   // Player half-court (bottom)
   ctx.fillStyle = '#d97736';
   ctx.fillRect(60, 310, CANVAS_WIDTH - 120, 260);
+  ctx.strokeStyle = 'rgba(255, 255, 255, 0.2)';
+  ctx.lineWidth = 1.5;
+  ctx.beginPath();
+  ctx.moveTo(CANVAS_WIDTH / 2, 310);
+  ctx.lineTo(CANVAS_WIDTH / 2, 570);
+  ctx.moveTo(60, 440);
+  ctx.lineTo(CANVAS_WIDTH - 60, 440);
+  ctx.stroke();
   ctx.strokeStyle = '#ffffff';
   ctx.lineWidth = 3;
   ctx.strokeRect(60, 95, CANVAS_WIDTH - 120, 475);
