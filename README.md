@@ -9,3 +9,5 @@ A 2D HTML5 Canvas sports strategy game where you place players to intercept inco
 - **6 Progressive Levels**: Intercept the target number of shots before losing 3 lives.
 
 - Polished gameplay balance and HUD clarity.
+
+- Verified 60fps requestAnimationFrame loop.
